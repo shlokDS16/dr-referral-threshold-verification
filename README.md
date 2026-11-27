@@ -1,7 +1,7 @@
 # Local label budgets for verifying AI diabetic retinopathy referral thresholds: evidence from Brazilian and Chinese cohorts
 
 Analysis code, frozen analysis plan with its addendum, and aggregate result tables. Authors: [AUTHORS: pending].
-Repository: https://github.com/shlokDS16/dr-referral-threshold-verification . Archive: https://doi.org/10.5281/zenodo.24579134 .
+Repository: https://github.com/shlokDS16/dr-referral-threshold-verification . Archive: https://doi.org/10.5281/zenodo.24579566 .
 
 ## Contents
 - `research/prereg/`: the analysis plan and addendum (unchanged bytes) and the declared cells and source thresholds.
