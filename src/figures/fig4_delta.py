@@ -6,7 +6,7 @@ apply_style(); L = Ledger()
 fl = flagged_keys()
 fig, ax = plt.subplots(figsize=(W2, 3.9), constrained_layout=True)
 ax.axvline(10, color=INK2, lw=0.9, ls="--", zorder=1)
-ax.text(14, -0.62, "pre-specified H3 margin (10 per 1,000)", ha="left", va="center", fontsize=SZ["tick"], color=INK2)
+ax.text(14, -0.62, "prespecified H3 margin (10 per 1,000)", ha="left", va="center", fontsize=SZ["tick"], color=INK2)
 ax.axvline(0, color=GRID, lw=0.8, zorder=0)
 ytick, ylab = [], []
 for g, st in enumerate(STRATA):

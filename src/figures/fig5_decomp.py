@@ -1,10 +1,10 @@
-"""Fig 5: accounting decomposition of Delta_P1 at n* (primary cell): -offset + discreteness + information cost = Delta_P1."""
+"""Fig 5: accounting decomposition of Delta_P1 at n* (primary cell): -offset + discreteness + residual term = Delta_P1."""
 import math
 import matplotlib.pyplot as plt
 from style import *
 apply_style(); L = Ledger(); fl = flagged_keys()
 comp = [("offset", "$-$ offset", -1, OI["sky"], "s"), ("discreteness", "discreteness", 1, OI["orange"], "^"),
-        ("infocost", "information cost", 1, OI["green"], "D"), ("delta_p1", "$\Delta P_1$ (sum of the three)", 1, INK, "o")]
+        ("infocost", "residual term", 1, OI["green"], "D"), ("delta_p1", "$\Delta P_1$ (sum of the three)", 1, INK, "o")]
 fig, ax = plt.subplots(figsize=(W2, 3.8), constrained_layout=True)
 ax.axvline(0, color=INK2, lw=0.8)
 yt, yl = [], []

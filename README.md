@@ -1,6 +1,6 @@
 # Local label budgets for verifying AI diabetic retinopathy referral thresholds: evidence from Brazilian and Chinese cohorts
 
-Analysis code, frozen analysis plan with its addendum, and aggregate result tables. Authors: [AUTHORS: pending].
+Analysis code, frozen analysis plan with its addendum, and aggregate result tables. Authors: Shlok Goenka, Aryan Hundia, Vijayashree J, Jayashree J.
 Repository: https://github.com/shlokDS16/dr-referral-threshold-verification . Archive: https://doi.org/10.5281/zenodo.24579566 .
 
 ## Contents
@@ -9,6 +9,14 @@ Repository: https://github.com/shlokDS16/dr-referral-threshold-verification . Ar
   `c4f8da627655fa8c7c9a3a6fe02c0b6447dcebde9d6456cbb32dbb289dfbe871`.
 - `analysis/`, `src/`, `shared/scorebank/src/`: grader training, scoring, analysis, disclosure filters, tables and figures.
 - `tables/`, `results/`, `figures/tables/`: aggregate outputs after disclosure control.
+
+## Analyses added after review (post hoc, 27 November 2026)
+Added to this repository after the archived Zenodo version, which does not contain them.
+- `src/s21/`: ledger extraction, bound check, source-test recalibration, DeepDRiD operating characteristics, patients not
+  drawn for verification, image-level versus patient-level calibration, and an independent re-computation check.
+- `tables/summary_s21.csv`, `results/posthoc_open/`: open-data results only. No BRSET or mBRSET output of these analyses
+  is deposited.
+The scripts need the score bank, which is not distributed. They decide no hypothesis and replace no frozen result.
 
 ## Licence
 MIT (see `LICENSE`). It does not change the terms of the source datasets.

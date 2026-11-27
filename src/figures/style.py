@@ -114,7 +114,7 @@ BBSTYLE = {"convnext_tiny": dict(color=OI["blue"], marker="s"), "dinov2_vitb14":
            "effv2s": dict(color=OI["vermillion"], marker="o"), "retfound": dict(color=OI["purple"], marker="D")}
 PRIMARY_CELL = "D2-effv2s-s0"
 WITHHELD = "withheld (OI-017/OI-022)"
-H3_LABEL = "pre-specified H3 margin (10 per 1,000)"
+H3_LABEL = "prespecified H3 margin (10 per 1,000)"
 
 
 def flagged_keys():

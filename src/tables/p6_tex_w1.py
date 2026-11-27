@@ -73,7 +73,7 @@ for s, nm in ST:
         off = f"\\NUM{{{k('offset')}}} (interval withheld)"
     rows.append(" & ".join([nm, off, iv(k("discreteness")), iv(k("infocost")), iv(k("delta_p1")), iv(k("v_p1")) if False else n(k("v_p1"))]) + r" \\")
 write("t4_decomp", "{\\footnotesize\n\\begin{tabular}{@{}lllllr@{}}\n\\toprule\n"
-      "Stratum & Offset & Discreteness & Information cost & $\\Delta_{P1}$ & $V_{P1}$ \\\\\n\\midrule\n"
+      "Stratum & Offset & Discreteness & Residual term & $\\Delta_{P1}$ & $V_{P1}$ \\\\\n\\midrule\n"
       + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n}\n")
 
 # ---- Table 5: backbone medians ------------------------------------------------------------------------------------

@@ -21,9 +21,23 @@ LEDGERS = ["summary.csv", "summary_secondary.csv", "summary_derived.csv", "summa
 # P6 display rows added by script (one file per writer seat): tables/summary_p6_<seat>.csv
 import glob as _g
 LEDGERS += sorted(os.path.basename(x) for x in _g.glob(os.path.join(TABLES, "summary_p6_*.csv")))
+# FR-A-S21 post hoc rows (src/s21), last so that earlier lines of numbers.tex keep their order
+if os.path.exists(os.path.join(TABLES, "summary_s21.csv")):
+    LEDGERS.append("summary_s21.csv")
 OUT = os.path.join(ROOT, "paper", "common", "numbers.tex")
 COUNT_UNITS = {"count", "patients", "images"}
 BAND_RE = re.compile(r"band only[^:]*:\s*(-?\d+(?:\.\d+)?)\s*-\s*(-?\d+(?:\.\d+)?)")
+# X-22 bands carry a plus sign ("+0.01-0.03", "+>0.03"): they get key.band beside the existing blocked key
+SIGNED_RE = re.compile(r"band only[^:]*:\s*\+(?:(\d+\.\d+)\s*-\s*(\d+\.\d+)|([<>])\s*(\d+\.\d+))\s*$")
+# FR-A-S21 X-25 credentialed margin reading (a word, never a value) -> key.reading
+READING_RE = re.compile(r"^reading only[^:]*:\s*(above|not above)\s*$")
+
+
+def signed_band(m, dec):
+    if m.group(1):
+        return f"$+${fmt(m.group(1), dec)} to $+${fmt(m.group(2), dec)}"
+    word = "above" if m.group(3) == ">" else "below"
+    return f"{word} $+${fmt(m.group(4), dec)}"
 
 
 def fmt(x, dec):
@@ -77,12 +91,20 @@ def build():
             dec = r.get("rounding", "")
             val = (r.get("value") or "").strip()
             if val == "":
+                rd = READING_RE.search(r.get("description") or "")
+                if rd and led == "summary_s21.csv":
+                    lines.append(f"\\NUMdef{{{k}.reading}}{{{rd.group(1)}}}")
+                    continue
                 m = BAND_RE.search(r.get("description") or "")
                 if m:
                     lines.append(f"\\NUMdef{{{k}.band}}{{{fmt(m.group(1), dec)} to {fmt(m.group(2), dec)}}}")
                     nband += 1
                 else:
                     lines.append(f"\\NUMblock{{{k}}}{{no value in ledger}}")
+                    sm = SIGNED_RE.search(r.get("description") or "")
+                    if sm and k.startswith("expl.x22."):
+                        lines.append(f"\\NUMdef{{{k}.band}}{{{signed_band(sm, dec)}}}")
+                        nband += 1
                 continue
             if small_count(r):
                 lines.append(f"\\NUMdef{{{k}}}{{S}}")
