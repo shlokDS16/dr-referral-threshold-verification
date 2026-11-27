@@ -1,0 +1,130 @@
+key,value,ci_low,ci_high,interval_method,status,label,family_id,hypothesis_id,cohort,cell_id,design,backbone,seed,fold,aggregator,n_used,n_star_flag,unit,p_raw,p_holm,n_sites,n_buildings,n_events,source_file,run_id,estimand_version,data_year,freeze_hash,support_rule,description,rounding
+t1.prev.brset_canon.cell,0.06513479283517279,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,probability,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Referable share of patients in the stratum,3
+t1.ipp.brset_canon.cell,1.9144201194137869,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,images per patient,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Included images per patient,2
+t1.prev.brset_nikon.cell,0.06506506506506507,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,probability,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Referable share of patients in the stratum,3
+t1.ipp.brset_nikon.cell,1.8895562228895562,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,images per patient,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Included images per patient,2
+t1.prev.deepdrid.cell,0.496,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,probability,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Referable share of patients in the stratum,3
+t1.ipp.deepdrid.cell,3.984,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,images per patient,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Included images per patient,2
+t1.prev.mbrset.cell,0.23232323232323232,,,,derived,descriptive,F-P6-W1,,mbrset,,,,,,,,,probability,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Referable share of patients in the stratum,3
+t1.ipp.mbrset.cell,3.7948717948717947,,,,derived,descriptive,F-P6-W1,,mbrset,,,,,,,,,images per patient,,,,,,results/p4_shared/D2-effv2s-s0/table1_shared.csv,,,,,,Included images per patient,2
+d4.delta_p1.brset_canon.min,16.740273887020734,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"referrals per 1,000 screened",,,,,,tables/summary_secondary.csv,,,,,,Minimum of Delta_P1 over evaluable D4 fold rows (secondary family),1
+d4.delta_p1.brset_canon.max,532.3315913268862,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"referrals per 1,000 screened",,,,,,tables/summary_secondary.csv,,,,,,Maximum of Delta_P1 over evaluable D4 fold rows (secondary family),1
+d4.delta_p1.deepdrid.min,48.52107358949161,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"referrals per 1,000 screened",,,,,,tables/summary_secondary.csv,,,,,,Minimum of Delta_P1 over evaluable D4 fold rows (secondary family),1
+d4.delta_p1.deepdrid.max,208.26139943196483,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"referrals per 1,000 screened",,,,,,tables/summary_secondary.csv,,,,,,Maximum of Delta_P1 over evaluable D4 fold rows (secondary family),1
+d4.delta_p1.mbrset.min,555.0887152492406,,,,derived,descriptive,F-P6-W1,,mbrset,,,,,,,,,"referrals per 1,000 screened",,,,,,tables/summary_secondary.csv,,,,,,Minimum of Delta_P1 over evaluable D4 fold rows (secondary family),1
+d4.delta_p1.mbrset.max,747.2336901264972,,,,derived,descriptive,F-P6-W1,,mbrset,,,,,,,,,"referrals per 1,000 screened",,,,,,tables/summary_secondary.csv,,,,,,Maximum of Delta_P1 over evaluable D4 fold rows (secondary family),1
+t6.deepdrid.keep.5.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.keep.5.ref,423.2,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.keep.10.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.keep.10.ref,453.6,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.keep.20.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.keep.20.ref,514.3,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.p1.5.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.p1.5.ref,423.2,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.p1.10.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.p1.10.ref,453.6,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.p1.20.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.p1.20.ref,514.3,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.p2.5.miss,1.1,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.p2.5.ref,256.2,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.p2.10.miss,2.3,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.p2.10.ref,294.2,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.p2.20.miss,4.5,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.p2.20.ref,370.1,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.youd.5.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.youd.5.ref,626.8,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.youd.10.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.youd.10.ref,646.4,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.youd.20.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.youd.20.ref,685.7,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.d05.5.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.d05.5.ref,506.2,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.d05.10.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.d05.10.ref,532.1,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.d05.20.miss,0.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.d05.20.ref,584.1,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.orc.5.miss,4.8,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.orc.5.ref,116.8,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.deepdrid.orc.10.miss,9.7,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.orc.10.ref,158.2,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.deepdrid.orc.20.miss,19.4,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.deepdrid.orc.20.ref,241.0,,,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.brset_canon.youd.5.miss,0.0,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.brset_canon.youd.5.ref,869.6,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.brset_canon.youd.10.miss,0.0,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.brset_canon.youd.10.ref,876.5,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.brset_canon.youd.20.miss,0.0,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.brset_canon.youd.20.ref,890.2,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.brset_canon.orc.5.miss,5.0,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.brset_canon.orc.5.ref,182.2,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.brset_canon.orc.10.miss,10.0,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.brset_canon.orc.10.ref,219.9,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.brset_canon.orc.20.miss,20.0,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.brset_canon.orc.20.ref,295.5,,,,derived,descriptive,F-P6-W1,,brset_canon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.brset_nikon.orc.5.miss,4.9,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.brset_nikon.orc.5.ref,150.9,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 5 percent",1
+t6.brset_nikon.orc.10.miss,9.7,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.brset_nikon.orc.10.ref,190.5,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 10 percent",1
+t6.brset_nikon.orc.20.miss,19.5,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+t6.brset_nikon.orc.20.ref,269.6,,,,derived,descriptive,F-P6-W1,,brset_nikon,,,,,,,,,"per 1,000 screened",,,,,,figures/tables/t6_k7.csv,,,,,,"K7 benefit at the primary cell, programme prevalence 20 percent",1
+plan.04.p50,717,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.5 at prevalence 0.04,0
+plan.04.p95,955,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.95 at prevalence 0.04,0
+plan.05.p50,574,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.5 at prevalence 0.05,0
+plan.05.p95,763,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.95 at prevalence 0.05,0
+plan.07.p50,410,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.5 at prevalence 0.07,0
+plan.07.p95,544,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.95 at prevalence 0.07,0
+plan.10.p50,287,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.5 at prevalence 0.1,0
+plan.10.p95,379,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.95 at prevalence 0.1,0
+plan.15.p50,191,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.5 at prevalence 0.15,0
+plan.15.p95,251,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.95 at prevalence 0.15,0
+plan.20.p50,144,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.5 at prevalence 0.2,0
+plan.20.p95,187,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.95 at prevalence 0.2,0
+plan.25.p50,115,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.5 at prevalence 0.25,0
+plan.25.p95,149,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,src/tables/p6_rows_w1.py (binomial),,,,,,Smallest n with P(k >= 29) at least 0.95 at prevalence 0.25,0
+t4b.compared,1338,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,figures/tables/t4b_crosscheck.csv,,,,,,Planning cross-check rows compared,0
+t4b.informative,450,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,figures/tables/t4b_crosscheck.csv,,,,,,Informative rows,0
+t4b.outside,0,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,figures/tables/t4b_crosscheck.csv,,,,,,Rows outside 3 MC SE of the exact value,0
+t4b.outside_inf,0,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,figures/tables/t4b_crosscheck.csv,,,,,,Informative rows outside 3 MC SE,0
+k1.n_evaluable,1428,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,runs/p4-summary/summary_verdicts.json#K1,,,,,,Evaluable K1 rows,0
+k1.engine_flags,5,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,runs/p4-summary/summary_verdicts.json#K1,,,,,,Engine checks outside 3 MC SE,0
+k4.cells_declared,34,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,runs/p4-summary/summary_verdicts.json,,,,,,Declared cells,0
+k4.cells_analysed,34,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,runs/p4-summary/summary_verdicts.json,,,,,,Analysed cells,0
+k4.cells_analysed_d2,14,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,runs/p4-summary/summary_verdicts.json,,,,,,Analysed D2 cells,0
+x.x22.srctest.min,0.6334,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,probability,,,,,,tables/summary_exploratory.csv,,,,,,X-22 source test sensitivity at t0 (minimum of seed medians over rows),3
+x.x22.srctest.max,0.7529,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,probability,,,,,,tables/summary_exploratory.csv,,,,,,X-22 source test sensitivity at t0 (maximum of seed medians over rows),3
+x.x22.ddrtest.min,0.6014,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,probability,,,,,,tables/summary_exploratory.csv,,,,,,X-22 DDR test sensitivity at t0 (minimum of seed medians over rows),3
+x.x22.ddrtest.max,0.7367,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,probability,,,,,,tables/summary_exploratory.csv,,,,,,X-22 DDR test sensitivity at t0 (maximum of seed medians over rows),3
+x.x22.sel.min,0.9006,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,probability,,,,,,tables/summary_exploratory.csv,,,,,,X-22 source validation sensitivity at t0 (minimum of seed medians over rows),3
+x.x22.sel.max,0.9006,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,probability,,,,,,tables/summary_exploratory.csv,,,,,,X-22 source validation sensitivity at t0 (maximum of seed medians over rows),3
+x.x23.g0.min,0.6441,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,standardized difference,,,,,,tables/summary_exploratory.csv,,,,,,X-23 non-referable score shift (minimum of seed medians over rows),1
+x.x23.g0.max,3.8172,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,standardized difference,,,,,,tables/summary_exploratory.csv,,,,,,X-23 non-referable score shift (maximum of seed medians over rows),1
+x.x23.ref_other.min,-0.1593,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,standardized difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-23 referable shift, non-mBRSET (minimum of seed medians over rows)",1
+x.x23.ref_other.max,0.0794,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,standardized difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-23 referable shift, non-mBRSET (maximum of seed medians over rows)",1
+x.x23.ref_mb.min,-0.9496,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,standardized difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-23 referable shift, mBRSET (minimum of seed medians over rows)",1
+x.x23.ref_mb.max,-0.4856,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,standardized difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-23 referable shift, mBRSET (maximum of seed medians over rows)",1
+x.x21.dS85.min,-0.0054,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,X-21 change in DeepDRiD sensitivity (minimum of seed medians over rows),3
+x.x21.dS85.max,0.0,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,X-21 change in DeepDRiD sensitivity (maximum of seed medians over rows),3
+x.x21.dauc85.min,-0.0049,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,X-21 change in DeepDRiD AUC (minimum of seed medians over rows),3
+x.x21.dauc85.max,0.0043,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,X-21 change in DeepDRiD AUC (maximum of seed medians over rows),3
+x.x20.dt085.min,0.0212,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,logit,,,,,,tables/summary_exploratory.csv,,,,,,X-20 shift of t0 after removing looser matches (minimum of seed medians over rows),2
+x.x20.dt085.max,0.1398,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,logit,,,,,,tables/summary_exploratory.csv,,,,,,X-20 shift of t0 after removing looser matches (maximum of seed medians over rows),2
+x.x24.r05.min,-0.0181,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-24 change in DeepDRiD sensitivity, 5 percent flipped (minimum of seed medians over rows)",3
+x.x24.r05.max,-0.0138,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-24 change in DeepDRiD sensitivity, 5 percent flipped (maximum of seed medians over rows)",3
+x.x24.r10.min,-0.0348,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-24 change in DeepDRiD sensitivity, 10 percent flipped (minimum of seed medians over rows)",3
+x.x24.r10.max,-0.0256,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-24 change in DeepDRiD sensitivity, 10 percent flipped (maximum of seed medians over rows)",3
+x.x24.r20.min,-0.0624,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-24 change in DeepDRiD sensitivity, 20 percent flipped (minimum of seed medians over rows)",3
+x.x24.r20.max,-0.0446,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,difference,,,,,,tables/summary_exploratory.csv,,,,,,"X-24 change in DeepDRiD sensitivity, 20 percent flipped (maximum of seed medians over rows)",3
+x.x21.n85,180,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,tables/summary_exploratory.csv,,,,,,X-21 DeepDRiD patients removed at structural similarity 0.85,0
+x.x21.n90,57,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,patients,,,,,,tables/summary_exploratory.csv,,,,,,X-21 DeepDRiD patients removed at structural similarity 0.90,0
+cfg.res_cnn,384,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,pixels,,,,,,shared/scorebank/SCOREBANK-SPEC.md s.0 (v0.2),,,,,,Input side of ConvNeXt-T and EfficientNetV2-S,0
+cfg.res_vit,224,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,pixels,,,,,,shared/scorebank/SCOREBANK-SPEC.md s.0 (v0.2),,,,,,Input side of DINOv2 ViT-B and RETFound,0
+cfg.cache,448,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,pixels,,,,,,shared/scorebank/SCOREBANK-SPEC.md s.0 (v0.2),,,,,,Cached crop side before resizing,0
+cfg.lr_grid,3,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,values,,,,,,shared/scorebank/SCOREBANK-SPEC.md s.0 (v0.2),,,,,,Learning rates tried per backbone on half of the training pool,0
+dup.ddr_pairs,93,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,research/reports/ML_AUDIT_FIXES_S13.md s.M06 (shared/scorebank/dup/DUP_SUMMARY.md),,,,,,Confirmed DDR cross-split near-duplicate pairs,0
+dup.aptos_pairs,51,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,research/reports/ML_AUDIT_FIXES_S13.md s.M06 (shared/scorebank/dup/DUP_SUMMARY.md),,,,,,Confirmed APTOS cross-split near-duplicate pairs,0
+dup.ddr_deepdrid_pairs,13,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,research/reports/ML_AUDIT_FIXES_S13.md s.M06 (shared/scorebank/dup/DUP_SUMMARY.md),,,,,,Confirmed DDR and DeepDRiD pairs,0
+dup.deepdrid_images,8,,,,derived,descriptive,F-P6-W1,,,,,,,,,,,count,,,,,,research/reports/ML_AUDIT_FIXES_S13.md s.M06 (shared/scorebank/dup/DUP_SUMMARY.md),,,,,,DeepDRiD images removed from every evaluation,0
+s_t0.deepdrid.d2.convnext_tiny.median.cell,0.9959677419354839,0.9879032258064516,0.9959677419354839,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,probability,,,,,,results/p4_open/deepdrid_s_t0.csv,,,,,,"DeepDRiD sensitivity of t0, median over seeds; ci columns hold seed minimum and maximum (not an interval)",3
+s_t0.deepdrid.d2.dinov2_vitb14.median.cell,0.9919354838709677,0.9879032258064516,0.9959677419354839,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,probability,,,,,,results/p4_open/deepdrid_s_t0.csv,,,,,,"DeepDRiD sensitivity of t0, median over seeds; ci columns hold seed minimum and maximum (not an interval)",3
+s_t0.deepdrid.d2.effv2s.median.cell,1.0,0.9959677419354839,1.0,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,probability,,,,,,results/p4_open/deepdrid_s_t0.csv,,,,,,"DeepDRiD sensitivity of t0, median over seeds; ci columns hold seed minimum and maximum (not an interval)",3
+s_t0.deepdrid.d2.retfound.median.cell,0.9798387096774194,0.967741935483871,0.9838709677419355,,derived,descriptive,F-P6-W1,,deepdrid,,,,,,,,,probability,,,,,,results/p4_open/deepdrid_s_t0.csv,,,,,,"DeepDRiD sensitivity of t0, median over seeds; ci columns hold seed minimum and maximum (not an interval)",3

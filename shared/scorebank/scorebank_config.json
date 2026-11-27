@@ -1,0 +1,330 @@
+{
+ "_note": "SCOREBANK config, frozen (md5) with SCOREBANK-SPEC.md. Backbone keys: convnext_tiny = cnx_t, effv2s = effv2_s, dinov2_vitb14 = dino_b, retfound = retfound_l.",
+ "designs": {
+  "pooled_public": {
+   "train": {
+    "ddr": [
+     "train"
+    ],
+    "aptos2019": [
+     "train"
+    ],
+    "idrid": [
+     "train"
+    ]
+   },
+   "select": {
+    "ddr": [
+     "valid"
+    ],
+    "aptos2019": [
+     "valid"
+    ]
+   },
+   "internal_test": {
+    "ddr": [
+     "test"
+    ],
+    "aptos2019": [
+     "test"
+    ],
+    "idrid": [
+     "test"
+    ]
+   },
+   "train_overrides": {
+    "epochs": 12,
+    "min_epochs": 6
+   }
+  },
+  "deepdrid_src": {
+   "train": {
+    "deepdrid": [
+     "train"
+    ]
+   },
+   "select": {
+    "deepdrid": [
+     "valid"
+    ]
+   },
+   "internal_test": {
+    "deepdrid": [
+     "test"
+    ]
+   },
+   "train_overrides": {
+    "epochs": 25,
+    "min_epochs": 10
+   }
+  },
+  "brset_src_cv": {
+   "cv": {
+    "dataset": "brset",
+    "folds_file": "folds_brset_v1.csv",
+    "n_folds": 5,
+    "select_frac": 0.1
+   },
+   "samples_per_epoch": 8000,
+   "train_overrides": {
+    "epochs": 8,
+    "min_epochs": 4
+   }
+  }
+ },
+ "backbones": {
+  "convnext_tiny": {
+   "kind": "timm",
+   "timm_name": "convnext_tiny.fb_in1k",
+   "weights": "<HOME>/Downloads/NRDI review paper/data/weights/convnext_tiny.fb_in1k/model.safetensors",
+   "img": 384,
+   "micro_batch": 16,
+   "eval_batch": 64,
+   "lr_grid": [
+    0.0001,
+    0.0002,
+    0.0004
+   ],
+   "drop_path": 0.1,
+   "head_lr_mult": 10.0,
+   "channels_last": true
+  },
+  "effv2s": {
+   "kind": "timm",
+   "timm_name": "tf_efficientnetv2_s.in21k_ft_in1k",
+   "weights": "<HOME>/Downloads/NRDI review paper/data/weights/tf_efficientnetv2_s.in21k_ft_in1k/model.safetensors",
+   "img": 384,
+   "micro_batch": 16,
+   "eval_batch": 64,
+   "lr_grid": [
+    0.0002,
+    0.0004,
+    0.0008
+   ],
+   "drop_path": 0.1,
+   "head_lr_mult": 10.0,
+   "channels_last": true
+  },
+  "dinov2_vitb14": {
+   "kind": "timm",
+   "timm_name": "vit_base_patch14_dinov2.lvd142m",
+   "weights": "<HOME>/Downloads/NRDI review paper/data/weights/vit_base_patch14_dinov2.lvd142m/model.safetensors",
+   "img": 224,
+   "micro_batch": 16,
+   "eval_batch": 64,
+   "lr_grid": [
+    5e-05,
+    0.0001,
+    0.0002
+   ],
+   "llrd": 0.75,
+   "head_lr_mult": 10.0,
+   "drop_path": 0.1
+  },
+  "retfound": {
+   "kind": "retfound",
+   "timm_name": "vit_large_patch16_224",
+   "weights": "<PROJECT_ROOT>/shared/scorebank/weights/retfound_encoder.safetensors",
+   "img": 224,
+   "micro_batch": 16,
+   "eval_batch": 64,
+   "lr_grid": [
+    3e-05,
+    6e-05,
+    0.00012
+   ],
+   "llrd": 0.85,
+   "head_lr_mult": 10.0,
+   "drop_path": 0.2,
+   "grad_ckpt": true
+  }
+ },
+ "train": {
+  "eff_batch": 32,
+  "warmup_frac": 0.05,
+  "lr_floor": 0.1,
+  "weight_decay": 0.05,
+  "grad_clip": 1.0,
+  "ema_decay": 0.999,
+  "aug_strength": 0.6,
+  "patience_epochs": 4,
+  "lrcheck_epochs": 4,
+  "workers": 4,
+  "ckpt_minutes": 5,
+  "mem_frac": 0.88
+ },
+ "queue_rules": {
+  "chunk_minutes": 30,
+  "guard_minutes": 40,
+  "cooldown_seconds": 360,
+  "min_free_gb": 3.0,
+  "min_free_disk_gb": 12,
+  "max_other_gpu_mib": 2500
+ },
+ "queue": [
+  {
+   "type": "lrcheck",
+   "backbone": "convnext_tiny"
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "deepdrid_src",
+   "seed": 0
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "pooled_public",
+   "seed": 0,
+   "embed": true
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "pooled_public",
+   "seed": 1
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "pooled_public",
+   "seed": 2
+  },
+  {
+   "type": "lrcheck",
+   "backbone": "dinov2_vitb14"
+  },
+  {
+   "type": "train",
+   "backbone": "dinov2_vitb14",
+   "design": "pooled_public",
+   "seed": 0,
+   "embed": true
+  },
+  {
+   "type": "lrcheck",
+   "backbone": "retfound"
+  },
+  {
+   "type": "train",
+   "backbone": "retfound",
+   "design": "pooled_public",
+   "seed": 0,
+   "embed": true
+  },
+  {
+   "type": "lrcheck",
+   "backbone": "effv2s"
+  },
+  {
+   "type": "train",
+   "backbone": "effv2s",
+   "design": "pooled_public",
+   "seed": 0,
+   "embed": true
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "brset_src_cv",
+   "seed": 0
+  },
+  {
+   "type": "train",
+   "backbone": "effv2s",
+   "design": "pooled_public",
+   "seed": 1
+  },
+  {
+   "type": "train",
+   "backbone": "dinov2_vitb14",
+   "design": "pooled_public",
+   "seed": 1
+  },
+  {
+   "type": "train",
+   "backbone": "retfound",
+   "design": "pooled_public",
+   "seed": 1
+  },
+  {
+   "type": "train",
+   "backbone": "effv2s",
+   "design": "pooled_public",
+   "seed": 2
+  },
+  {
+   "type": "train",
+   "backbone": "dinov2_vitb14",
+   "design": "pooled_public",
+   "seed": 2
+  },
+  {
+   "type": "train",
+   "backbone": "retfound",
+   "design": "pooled_public",
+   "seed": 2
+  },
+  {
+   "type": "train",
+   "backbone": "dinov2_vitb14",
+   "design": "brset_src_cv",
+   "seed": 0
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "deepdrid_src",
+   "seed": 1
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "deepdrid_src",
+   "seed": 2
+  },
+  {
+   "type": "train",
+   "backbone": "effv2s",
+   "design": "deepdrid_src",
+   "seed": 0
+  },
+  {
+   "type": "train",
+   "backbone": "dinov2_vitb14",
+   "design": "deepdrid_src",
+   "seed": 0
+  },
+  {
+   "type": "train",
+   "backbone": "retfound",
+   "design": "deepdrid_src",
+   "seed": 0
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "pooled_public",
+   "seed": 3
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "pooled_public",
+   "seed": 4
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "brset_src_cv",
+   "seed": 1
+  },
+  {
+   "type": "train",
+   "backbone": "convnext_tiny",
+   "design": "brset_src_cv",
+   "seed": 2
+  }
+ ]
+}

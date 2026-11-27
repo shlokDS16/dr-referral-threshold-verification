@@ -1,0 +1,25 @@
+Cohort,Rule,missed at 5%,referrals at 5%,missed at 10%,referrals at 10%,missed at 20%,referrals at 20%,Flags
+DeepDRiD,Keep t0,0.0,423.2,0.0,453.6,0.0,514.3,
+DeepDRiD,Certify (P1),0.0,423.2,0.0,453.6,0.0,514.3,
+DeepDRiD,Certify (P2),1.1,256.2,2.3,294.2,4.5,370.1,
+DeepDRiD,Max-Youden,0.0,626.8,0.0,646.4,0.0,685.7,
+DeepDRiD,Default 0.5,0.0,506.2,0.0,532.1,0.0,584.1,
+DeepDRiD,Oracle (non-deployable),4.8,116.8,9.7,158.2,19.4,241.0,
+"BRSET, Canon camera",Keep t0,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+"BRSET, Canon camera",Certify (P1),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),extra_withheld_OI-017_OI-022;withheld_D-S18-1_mcmean
+"BRSET, Canon camera",Certify (P2),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),extra_withheld_OI-017_OI-022;withheld_D-S18-1_mcmean
+"BRSET, Canon camera",Max-Youden,withheld,869.6,withheld,876.5,withheld,890.2,extra_withheld_OI-017_OI-022
+"BRSET, Canon camera",Default 0.5,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+"BRSET, Canon camera",Oracle (non-deployable),withheld,182.2,withheld,219.9,withheld,295.5,extra_withheld_OI-017_OI-022
+"BRSET, Nikon camera",Keep t0,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+"BRSET, Nikon camera",Certify (P1),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),extra_withheld_OI-017_OI-022;withheld_D-S18-1_mcmean
+"BRSET, Nikon camera",Certify (P2),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),extra_withheld_OI-017_OI-022;withheld_D-S18-1_mcmean
+"BRSET, Nikon camera",Max-Youden,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+"BRSET, Nikon camera",Default 0.5,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+"BRSET, Nikon camera",Oracle (non-deployable),withheld,150.9,withheld,190.5,withheld,269.6,extra_withheld_OI-017_OI-022
+mBRSET,Keep t0,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+mBRSET,Certify (P1),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),extra_withheld_OI-017_OI-022;withheld_D-S18-1_mcmean
+mBRSET,Certify (P2),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),extra_withheld_OI-017_OI-022;withheld_D-S18-1_mcmean
+mBRSET,Max-Youden,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+mBRSET,Default 0.5,withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022
+mBRSET,Oracle (non-deployable),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld,withheld (OI-017/OI-022),withheld_OI-017_OI-022

@@ -1,0 +1,5 @@
+threshold,grade,n_referable,n_missed,miss_share,lo95,hi95
+t0,2+3+4,71,withheld,withheld,withheld,withheld
+t0,all,71,withheld,withheld,withheld,withheld
+tR_P1_median_at_nstar,2+3+4,71,<11,,,
+tR_P1_median_at_nstar,all,71,suppressed,,,

@@ -1,0 +1,5 @@
+Cohort,N patients,K referable,n*,p_cert,"Delta_P1 per 1,000 [95% CI]","Delta_P2 per 1,000 [95% CI]",pr [95% CI],cr [95% CI],S(t0) [95% CI]
+DeepDRiD,500,248,72,0.968,"0.0 [0.0, 0.0]","-102.7 [-141.8, -73.7]","0.000 [0.000, 0.000]","0.968 [0.859, 0.996]","1.000 [0.985, 1.000]"
+"BRSET, Canon camera","5,527",360,585,0.957,"131.2 [50.9, 199.6]","100.1 [-0.9, 184.5]",withheld (OI-017/OI-022),withheld (OI-017/OI-022),withheld (OI-017/OI-022)
+"BRSET, Nikon camera","2,997",195,585,0.967,"247.6 [56.2, 401.7]","233.6 [18.4, 393.3]",withheld (OI-017/OI-022),withheld (OI-017/OI-022),withheld (OI-017/OI-022)
+mBRSET,"1,287",299,160,0.959,"410.9 [305.2, 482.1]","410.8 [304.8, 482.1]",withheld (OI-017/OI-022),withheld (OI-017/OI-022),withheld (OI-017/OI-022)

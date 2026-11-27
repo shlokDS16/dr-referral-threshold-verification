@@ -1,0 +1,9 @@
+Step,Quantity,Value,Source row
+1,Graded patients to label at the clinic (n*),72,"ledger n_star, DeepDRiD, primary cell"
+2,Probability that the labels allow a certificate (p_cert),0.968,"ledger p_cert, DeepDRiD, primary cell"
+3,"Decision: certificate issued (k >= 29 referable patients among n*) means keep t0 if verified, else certify a lower threshold; otherwise decline and keep t0",see Table 2,PREREG s.2
+4,"Extra referrals per 1,000 screened, certify (P1) versus keep t0, 95% interval","0.0 [0.0, 0.0]","ledger delta_p1, DeepDRiD, primary cell"
+5,"Referrals per 1,000 at programme prevalence 10%: keep t0",453.6,"k7_benefit.csv, DeepDRiD, t0, 0.10"
+6,"Referrals per 1,000 at programme prevalence 10%: certify (P1)",453.6,"k7_benefit.csv, DeepDRiD, P1_exact, 0.10"
+7,"Missed referable per 1,000 at programme prevalence 10%: keep t0",0.0,"k7_benefit.csv, DeepDRiD, t0, 0.10"
+8,"Missed referable per 1,000 at programme prevalence 10%: certify (P1)",0.0,"k7_benefit.csv, DeepDRiD, P1_exact, 0.10"

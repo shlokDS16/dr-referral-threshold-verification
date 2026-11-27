@@ -1,0 +1,6 @@
+{
+ "DeepDRiD": {"camera": "regular fundus; sites Nicheng, Nation, Shanghai (test-set site not given)", "country": "China", "grading_scheme": "ICDR column", "leakage_screen": "SSIM-confirmed pairs with DDR excluded from training and selection (train_excluded); within-set cross-split pairs reported", "ungradable": "every image graded; quality flag analysed as a stratum, not an exclusion"},
+ "BRSET-Canon": {"camera": "Canon CR", "country": "Brazil", "grading_scheme": "DR_ICDR", "leakage_screen": "no SSIM-confirmed pair with any other set; within-set pairs under different patient ids: fewer than 11", "ungradable": "quality flag analysed as a stratum, not an exclusion"},
+ "BRSET-Nikon": {"camera": "NIKON NF5050", "country": "Brazil", "grading_scheme": "DR_ICDR", "leakage_screen": "no SSIM-confirmed pair with any other set; within-set pairs under different patient ids: fewer than 11", "ungradable": "quality flag analysed as a stratum, not an exclusion"},
+ "mBRSET": {"camera": "portable (device not in labels)", "country": "Brazil", "grading_scheme": "final_icdr", "leakage_screen": "no SSIM-confirmed pair with any other set, including BRSET", "ungradable": "ungraded images (icdr_grade NA) excluded by the inclusion rule; quality flag analysed as a stratum"}
+}

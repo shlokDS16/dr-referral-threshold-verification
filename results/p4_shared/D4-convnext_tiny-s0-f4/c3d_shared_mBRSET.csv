@@ -1,0 +1,6 @@
+panel,B,reps,cohort,p_cert,n_used,miss_share,referrals_per_1000,labels_audit,labels_phase1
+keep_t0_fallback,50,500,1000,0.0,500,1.0,withheld,50.0,118.008
+keep_t0_fallback,100,500,1000,0.0,500,1.0,withheld,100.0,117.864
+keep_t0_fallback,150,500,1000,0.0,500,1.0,withheld,150.0,118.316
+certificate_only,300,500,1000,0.094,47,0.0,706.6078129907918,300.0,118.306
+keep_t0_fallback,300,500,1000,0.094,500,0.906,173.42346542346542,300.0,118.306

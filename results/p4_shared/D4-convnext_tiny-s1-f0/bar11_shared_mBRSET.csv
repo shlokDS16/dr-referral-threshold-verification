@@ -1,0 +1,5 @@
+threshold,grade,n_referable,n_missed,miss_share,lo95,hi95
+t0,2+3+4,299,73,0.24414715719063546,0.196533129449897,0.2969104125498513
+t0,all,299,73,0.24414715719063546,0.196533129449897,0.2969104125498513
+tR_P1_median_at_nstar,2+3+4,299,<11,,,
+tR_P1_median_at_nstar,all,299,suppressed,,,

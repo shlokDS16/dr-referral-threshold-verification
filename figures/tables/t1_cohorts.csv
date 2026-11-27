@@ -1,0 +1,5 @@
+Cohort,Patients N,Referable K,Prevalence,Images per patient,Camera,Country,Grading scheme,n* (graded patients),K5 criterion,Leakage screen,S(t0) [95% CI]
+DeepDRiD,500,248,0.496,3.98,"regular fundus; sites Nicheng, Nation, Shanghai (test-set site not given)",China,ICDR column,72,pass,SSIM-confirmed pairs with DDR excluded from training and selection (train_excluded); within-set cross-split pairs reported,"1.000 [0.985, 1.000]"
+"BRSET, Canon camera","5,527",360,0.065,1.91,Canon CR,Brazil,DR_ICDR,585,pass,no SSIM-confirmed pair with any other set; within-set pairs under different patient ids: fewer than 11,withheld (OI-017/OI-022)
+"BRSET, Nikon camera","2,997",195,0.065,1.89,NIKON NF5050,Brazil,DR_ICDR,585,pass,no SSIM-confirmed pair with any other set; within-set pairs under different patient ids: fewer than 11,withheld (OI-017/OI-022)
+mBRSET,"1,287",299,0.232,3.79,portable (device not in labels),Brazil,final_icdr,160,pass,"no SSIM-confirmed pair with any other set, including BRSET",withheld (OI-017/OI-022)

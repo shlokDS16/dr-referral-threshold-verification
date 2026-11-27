@@ -1,0 +1,7 @@
+Cohort,Backbone,Folds with values,"Delta_P1 per 1,000: range over folds",p_cert: range over folds
+DeepDRiD,ConvNeXt-T,15,48.5 to 208.3,0.964 to 0.971
+DeepDRiD,DINOv2 ViT-B,5,86.3 to 179.8,0.966 to 0.969
+"BRSET, Canon camera",ConvNeXt-T,15,16.7 to 348.7,0.840 to 0.988
+"BRSET, Canon camera",DINOv2 ViT-B,5,153.2 to 532.3,0.846 to 0.990
+mBRSET,ConvNeXt-T,15,559.8 to 747.2,0.960 to 0.965
+mBRSET,DINOv2 ViT-B,5,555.1 to 642.8,0.958 to 0.962
